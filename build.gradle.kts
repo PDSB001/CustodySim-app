@@ -7,14 +7,14 @@
 // AGP 官方给出的抬高方式就是在顶层构建脚本里显式声明 KGP 的 classpath。
 buildscript {
     dependencies {
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
     }
 }
 
 plugins {
     alias(libs.plugins.google.services) apply false
     alias(libs.plugins.android.application) apply false
-    id("com.android.library") version "9.5.1" apply false
+    id("com.android.library") version "9.5.3" apply false
     alias(libs.plugins.kotlin.compose) apply false
 }
 
